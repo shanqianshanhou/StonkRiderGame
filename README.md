@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/license-MIT-blue)]()
 
 <p align="center">
-  <em>Reddit 网友做了一款叫 StonkRider 的浏览器小游戏，可以在各种股票的 K 线图上骑越野摩托车。</em>
+  <em>做了一款叫 StonkRider 的浏览器小游戏，可以在各种股票的 K 线图上骑越野摩托车。</em>
 </p>
 
 ## 📖 简介
